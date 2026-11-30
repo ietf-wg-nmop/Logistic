@@ -5,7 +5,7 @@ https://github.com/orgs/ietf-wg-nmop/projects/1
 # Agenda Items (30/11/2026)
 * IETF127 minutes
 * Email from Adrian (CATS doc)
-* Doc status
+* Doc status and AIs
 
 # Agenda Items (10/11/2026)
 * Discuss NMOP agenda @ IETF127
