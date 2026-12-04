@@ -2,6 +2,10 @@
 
 https://github.com/orgs/ietf-wg-nmop/projects/1
 
+# Agenda Items (07/12/2026)
+* Email from Thomas (OPSAREA @IETF128)
+* Send email to WG wrt secretary role
+
 # Agenda Items (30/11/2026)
 * IETF127 minutes
 * Email from Adrian (CATS doc)
