@@ -6,6 +6,7 @@ https://github.com/orgs/ietf-wg-nmop/projects/1
 * Recharter emails (Mahesh/Med)
 * Email from Thomas (OPSAREA @IETF128)
 * Status of various docs
+* second secretary: I answered
 * (draft-ietf-green-capability-discovery-01)
 
 ~~# Agenda Items (07/12/2026)~~
