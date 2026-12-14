@@ -2,9 +2,14 @@
 
 https://github.com/orgs/ietf-wg-nmop/projects/1
 
-# Agenda Items (07/12/2026)
+# Agenda Items (14/12/2026)
+* Recharter emails (Mahesh/Med)
 * Email from Thomas (OPSAREA @IETF128)
-* Send email to WG wrt secretary role
+* Status of various docs
+
+~~# Agenda Items (07/12/2026)~~
+~~* Email from Thomas (OPSAREA @IETF128)~~
+~~* Send email to WG wrt secretary role~~
 
 # Agenda Items (30/11/2026)
 * IETF127 minutes
